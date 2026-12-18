@@ -1,0 +1,295 @@
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Saba Alina</title>
+ 
+<style>
+:root {
+  --bg: #050505;
+  --card: #100b06;
+  --gold: #f5b52e;
+  --text: #f7f3eb;
+  --muted: #c9bda9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px 14px;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse at center, rgba(245,181,46,.12), transparent 42%),
+    var(--bg);
+  font-family: Arial, sans-serif;
+}
+
+.page-card {
+  width: min(100%, 450px);
+  min-height: 760px;
+  padding: 34px 32px;
+  text-align: center;
+  border: 1px solid rgba(245,181,46,.58);
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 0 45px rgba(245,181,46,.12);
+}
+
+.avatar {
+  width: 136px;
+  height: 136px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--gold);
+  box-shadow: 0 0 22px rgba(245,181,46,.2);
+}
+
+h1 {
+  margin: 22px 0 12px;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 7vw, 42px);
+  line-height: 1.08;
+  font-variant: small-caps;
+}
+
+.markets {
+  margin-bottom: 28px;
+  color: #d5a849;
+  font-size: 13px;
+  letter-spacing: 4px;
+}
+
+.join-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 62px;
+  margin-bottom: 34px;
+  border-radius: 16px;
+  color: #171006;
+  background: linear-gradient(180deg, #ffc447, #eaa51f);
+  box-shadow: 0 9px 24px rgba(245,181,46,.2);
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: 800;
+  transition: .2s;
+}
+
+.join-button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+}
+
+.telegram-icon {
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+
+.features {
+  display: grid;
+  gap: 18px;
+  margin-bottom: 32px;
+  text-align: left;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 42px;
+  font-size: 16px;
+  letter-spacing: .4px;
+  text-transform: uppercase;
+}
+
+.feature-icon {
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  color: var(--gold);
+  font-size: 21px;
+  background: rgba(245,181,46,.07);
+}
+
+.note {
+  margin: 28px 0 22px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.disclaimer {
+  margin: 0;
+  padding-top: 18px;
+  border-top: 1px solid rgba(245,181,46,.25);
+  color: #b8ad9d;
+  font-size: 11px;
+  line-height: 1.55;
+}
+
+@media (max-width: 420px) {
+  .page-card {
+    padding: 28px 22px;
+    min-height: auto;
+  }
+
+  .avatar {
+    width: 116px;
+    height: 116px;
+  }
+
+  .feature {
+    font-size: 14px;
+  }
+
+  .markets {
+    letter-spacing: 2.5px;
+  }
+}
+</style>
+<style id="sb_cln_style">ins[class*="adsbygoogle"],ins[class*="adsbyadop"],[id*="div-gpt-ad"],amp-ad{display:none !important;}</style></head>
+
+<body>
+
+<main class="page-card">
+
+  <img class="avatar" id="profileImage" src="photo_2025-10-07 15.56.09.jpeg" alt="Community profile">
+
+  <h1 id="brandName">Alina Saba Work<br></h1>
+
+  <p class="markets" id="marketLine">Hurry! Only 3 Seats Available</p>
+
+  <a class="join-button" id="joinLink" href="https://t.me/+WLJBZLNe0x9hZmVl" target="_blank" rel="noopener noreferrer">
+    <svg class="telegram-icon" viewBox="0 0 24 24">
+      <path d="M21.7 4.3 18.6 19c-.2 1-1 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 12.7l-4.8-1.5c-1-.3-1-1 .2-1.5L20 3.1c.8-.3 1.9.2 1.7 1.2Z"></path>
+    </svg>
+    <span id="buttonText">JOIN TELEGRAM CHANNEL</span>
+  </a>
+
+  <section class="features" id="featureList"><div class="feature"><span class="feature-icon">✓</span><span>COPY PASTE WORK</span></div><div class="feature"><span class="feature-icon">☆</span><span>SIMPLE DATA ENTRY TASKS</span></div><div class="feature"><span class="feature-icon">◎</span><span>WORK DETAILS & GUIDANCE</span></div></section>
+
+<!-- SECOND BUTTON -->
+
+
+<p class="note" id="supportingText">Join our Telegram channel to check work details, available tasks and genuine feedback before getting started.</p>
+
+  <p class="disclaimer" id="disclaimer">Work details, eligibility and payment terms will be shared transparently. Please verify all details before registration. No guaranteed earnings.</p>
+
+</main>
+
+<script src="https://connect.facebook.net/signals/config/1805333947428499?v=2.9.451&amp;r=stable&amp;domain=99-v3v7.vercel.app&amp;im=1&amp;hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&amp;ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI" async=""></script><script async="" src="https://connect.facebook.net/en_US/fbevents.js"></script><script>
+
+/* =====================================
+   EDIT YOUR WEBSITE FROM THIS SECTION
+===================================== */
+
+const PAGE_SETTINGS = {
+
+  pageTitle: "Pankaj Bhardwaj",
+
+  brandName: "Pankaj Bhardwaj<br>",
+
+  marketLine: "NIFTY · BANKNIFTY · SENSEX",
+
+  buttonText: "JOIN COMMUNITY",
+
+  telegramUrl: "https://t.me/+WLJBZLNe0x9hZmVl",
+
+  profileImage: "photo_2025-10-07 15.56.09.jpeg",
+
+  supportingText:
+    "Learn at your own pace. Understand market concepts and make informed decisions.",
+
+  disclaimer:
+    "Educational information only. This page does not provide stock-specific buy/sell recommendations, personalised investment advice, or guaranteed returns. Market investments involve risk.",
+
+  features: [
+    "Market learning resources",
+    "Technical analysis concepts",
+    "General market updates"
+  ]
+
+};
+
+/* =====================================
+   APPLY SETTINGS
+===================================== */
+
+document.title = PAGE_SETTINGS.pageTitle;
+
+document.getElementById("brandName").innerHTML =
+  PAGE_SETTINGS.brandName;
+
+document.getElementById("marketLine").textContent =
+  PAGE_SETTINGS.marketLine;
+
+document.getElementById("buttonText").textContent =
+  PAGE_SETTINGS.buttonText;
+
+document.getElementById("joinLink").href =
+  PAGE_SETTINGS.telegramUrl;
+
+document.getElementById("profileImage").src =
+  PAGE_SETTINGS.profileImage;
+
+document.getElementById("supportingText").textContent =
+  PAGE_SETTINGS.supportingText;
+
+document.getElementById("disclaimer").textContent =
+  PAGE_SETTINGS.disclaimer;
+
+const featureList = document.getElementById("featureList");
+
+featureList.innerHTML = "";
+
+PAGE_SETTINGS.features.forEach((feature, index) => {
+
+  const row = document.createElement("div");
+  row.className = "feature";
+
+  const icon = document.createElement("span");
+  icon.className = "feature-icon";
+  icon.textContent = ["✓", "☆", "◎"][index % 3];
+
+  const label = document.createElement("span");
+  label.textContent = feature;
+
+  row.append(icon, label);
+  featureList.appendChild(row);
+
+});
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1805333947428499');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1805333947428499&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+      
+ </h2></div>
+
+
+</body>
